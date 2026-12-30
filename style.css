@@ -75,12 +75,8 @@ nav a:hover {
 
 /* Footer */
 footer {
-    place-items: center;
-    margin-left: 50px;
-    margin-right: 50px;
-    width: 10px;
-    height:10px;
+    background-color: #172554;
     color: white;
     text-align: center;
-    padding: 15px;
+    padding: 30px;
 }
